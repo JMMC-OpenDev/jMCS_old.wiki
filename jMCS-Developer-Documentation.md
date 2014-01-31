@@ -1,4 +1,4 @@
-jMCS is a collection of APIs and JAR files shared by all JMMC Java-based GUI applications, and also [others](SupportedApplicationList).
+jMCS is a collection of APIs and JAR files shared by all JMMC Java-based GUI applications, and also [[others software]].
 
 The general philosophy is :
 
@@ -8,11 +8,11 @@ The general philosophy is :
 
 You can have further details on each main jMCS topic by browsing the following pages :
 
-1. [Application Startup](HowToStartApplication)
-1. [Application Description](HowToDescribeApplication)
-1. [Menu Bar Description](HowToDescribeMenubar)
-1. [User Preferences Facilities](HowToUsePreferences)
-1. [GUI Facilities](HowToUseGuiFacilities)
-1. [Logging Facilities](HowToUseLoggingFacilities)
-1. [Networking Facilities](HowToUseNetworkFacilities)
-1. [Utility Classes](HowToUseUtilsFacilities)
+1. [[Application Startup]]
+1. [[Application Description]]
+1. [[Menu Bar Description]]
+1. [[User Preferences Facilities]]
+1. [[GUI Facilities]]
+1. [[Logging Facilities]]
+1. [[Networking Facilities]]
+1. [[Utility Classes]]
