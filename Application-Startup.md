@@ -42,7 +42,7 @@ public class YourMainClass extends App {
     }
 
     public static void main(String[] args) {
-        Bootstrapper.launch(new YourMainClass(args));
+        Bootstrapper.launchApp(new YourMainClass(args));
     }
 }
 ```
