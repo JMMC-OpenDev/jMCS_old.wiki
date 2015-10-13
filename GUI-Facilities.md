@@ -9,7 +9,7 @@ This singleton can be used to _discreetly_ provide the end-user with ongoing pro
 
 You can then easily set its message from anywhere in your application with `StatusBar.show("Insert your message here...");`. End-users can also review StatusBar messages history from the provided log window in the `Help` menu.
 
-### Search Field : a textfield dediicated to searching tasks
+### Search Field : a textfield dedicated to searching tasks
 This widget (based on [work](http://elliotth.blogspot.com/2004/09/cocoa-like-search-field-for-java.html) from [Elliott Hughes](mailto:enh@jessies.org)) can easily be used with an `ActionListener` to perform searches throughout your data or using webservices.
 
 `SearchField` *SHOULD ALWAYS* be prefered to a standard one, as its shape is easily associated with searching capabilities by end-users.
